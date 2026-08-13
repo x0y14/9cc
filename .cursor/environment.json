@@ -1,0 +1,4 @@
+{
+  "name": "9cc (arm64 C compiler)",
+  "install": "sudo apt-get update && sudo apt-get install -y --no-install-recommends gcc-aarch64-linux-gnu qemu-user qemu-user-static && (cd 9cc && gcc -o 9cc 9cc.c parser.c codegen.c)"
+}
